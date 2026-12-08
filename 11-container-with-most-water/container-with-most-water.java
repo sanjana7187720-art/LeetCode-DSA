@@ -11,7 +11,7 @@ class Solution {
             while (left < right) {
                 Area = (right - left) * Math.min(height[left], height[right]);
                 if (Area > max)
-                    max = Area;//testing purpose 3
+                    max = Area;//testing purpose 4
 
                 if (height[right] < height[left])
                     right--;
